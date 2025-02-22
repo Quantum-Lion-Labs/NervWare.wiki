@@ -1,5 +1,3 @@
-# Creating a Simple Spawnable
-
 ## Setting up a synced object
 1. Acquire or make a model. Typically models used in NervBox are under 20k triangles. [Other information about model requirements here]
 

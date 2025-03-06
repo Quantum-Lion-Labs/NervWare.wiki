@@ -12,7 +12,9 @@ Once Unity Hub is installed you can install the correct editor version by either
 
 ## Required Modules
 NervWare SDK mods needs a few modules to work properly, so in the installer, choose `Android Build Support` and `Windows Build Support (IL2CPP)`
+
 ![image](https://github.com/user-attachments/assets/33912521-a5f9-4c2f-880f-3172a51650cd)
+
 ![image](https://github.com/user-attachments/assets/14370a80-a507-42ff-b2ce-e22d7c1ec49e)
 
 Everything else can be left unchecked. Press Continue to install Unity.

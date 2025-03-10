@@ -12,9 +12,11 @@ Beneath your spawnable root, create a new GameObject. Name it `Colliders`. Benea
 ![image](https://github.com/user-attachments/assets/23190912-3af9-4b04-be3c-17a652ffa602)
 
 Now that you have your model setup with colliders, it is time to add a rigidbody to make it have physical. Click on your spawnable root, choose Add Component -> Rigidbody. A rigidbody component will be added. In NervBox we typically use real-world masses for our spawnables, so it is a good practice to reference the real world version of your spawnable. Leave Interpolate to None and Collision Detection to Discrete unless you find that your spawnable is falling through the world in-game.
+
 ![image](https://github.com/user-attachments/assets/90a3fd87-afb0-4e78-a963-af6f2ee5ced4)
 
 You now have a physics object, but it still needs to be synced over the network. To do this, add a Networked Interactable component to the spawnable root. If there are any child rigidbodies, add a Networked Interactable to each of those as well. Your object won't work properly without this!
+
 ![image](https://github.com/user-attachments/assets/23fe9f5a-6262-459c-bd2d-66d55547bcd8)
 
 ## Grips

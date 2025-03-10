@@ -8,6 +8,7 @@ Create an empty GameObject, and name it whatever you want your spawnable name to
 ![image](https://github.com/user-attachments/assets/0f772529-315a-43fd-bf55-2880a0b88346)
 
 Beneath your spawnable root, create a new GameObject. Name it `Colliders`. Beneath this GameObject, create and add colliders for your model.
+
 ![image](https://github.com/user-attachments/assets/2a93bad2-565b-4489-a51a-aae5e307300d)
 ![image](https://github.com/user-attachments/assets/23190912-3af9-4b04-be3c-17a652ffa602)
 

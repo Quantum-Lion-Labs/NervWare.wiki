@@ -54,7 +54,8 @@ You are now ready to start packaging your Spawnable. To do this, create a folder
 
 ![image](https://github.com/user-attachments/assets/00ba18ed-f1ea-46e8-a88d-b962b1570527)
 
-Now that you have your spawnable prefab, right click on it in the Asset Browser and choose `Create Mod Data`. A mod data scriptable object will be created. 
+Now that you have your spawnable prefab, right click on it in the Asset Browser and choose `Create Mod Data`. A mod data scriptable object will be created.
+ 
 ![image](https://github.com/user-attachments/assets/50b0f705-4380-474d-8c65-41135fc841cc)
 
 Within this data you can fill out information about your mod for uploading. For Mod Type, choose `Spawnable`. Under Mod Assets, you must assign a logo for your mod. You can use the `Generate Temp Logo` button to create a simple grey and black logo, but a logo that reflects your mod is encouraged! More detail the better for other users!

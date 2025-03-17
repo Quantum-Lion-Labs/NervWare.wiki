@@ -7,12 +7,12 @@ Create an empty GameObject, and name it whatever you want your spawnable name to
 
 ![image](https://github.com/user-attachments/assets/0f772529-315a-43fd-bf55-2880a0b88346)
 
-Beneath your spawnable root, create a new GameObject. Name it `Colliders`. Beneath this GameObject, create and add colliders for your model.
+Beneath your spawnable root, create a new GameObject. Name it `Colliders`. Beneath this GameObject, create and add colliders for your model. We recommend using primitive colliders whenever possible, and avoiding mesh colliders with too many tris. 
 
 ![image](https://github.com/user-attachments/assets/2a93bad2-565b-4489-a51a-aae5e307300d)
 ![image](https://github.com/user-attachments/assets/23190912-3af9-4b04-be3c-17a652ffa602)
 
-Now that you have your model setup with colliders, it is time to add a rigidbody to make it have physical. Click on your spawnable root, choose Add Component -> Rigidbody. A rigidbody component will be added. In NervBox we typically use real-world masses for our spawnables, so it is a good practice to reference the real world version of your spawnable. Leave Interpolate to None and Collision Detection to Discrete unless you find that your spawnable is falling through the world in-game.
+Now that you have your model setup with colliders, it is time to add a rigidbody to make it have physical. Click on your spawnable root, then in the inspector choose Add Component -> Rigidbody. A rigidbody component will be added. Now you need to set the mass of your object in kilograms. In NervBox we typically use real-world masses for our spawnables, so it is a good practice to reference the real world version of your spawnable. Leave Interpolate to None and Collision Detection to Discrete unless you find that your spawnable is falling through the world in-game.
 
 ![image](https://github.com/user-attachments/assets/90a3fd87-afb0-4e78-a963-af6f2ee5ced4)
 
@@ -53,11 +53,11 @@ If you want your object to be able to be holstered, add a Slottable Object compo
 
 
 ## Packaging your Spawnable
-You are now ready to start packaging your Spawnable. To do this, create a folder within your project called `Prefabs`. Next, drag your prefab from the hierarchy into the `Prefabs` folder. This will create a prefab.
+You are now ready to start packaging your Spawnable. To do this, create a folder within your project called `Prefabs`. Next, drag your spawnable GameObject from the hierarchy into the `Prefabs` folder. This will create a prefab.
 
 ![image](https://github.com/user-attachments/assets/00ba18ed-f1ea-46e8-a88d-b962b1570527)
 
-Now that you have your spawnable prefab, right click on it in the Asset Browser and choose `Create Mod Data`. A mod data scriptable object will be created.
+Now that you have your spawnable prefab, right click on it in the Asset Browser and choose `Create Mod Data`. A mod data scriptable object will be created. These mod data scriptable objects will always be created in the root of the project. They contain information about your mod and store persistent data so that you can update your mod if needed.
  
 ![image](https://github.com/user-attachments/assets/50b0f705-4380-474d-8c65-41135fc841cc)
 

@@ -69,12 +69,6 @@ Once you have your mod packaged and ready, you can begin building it. To build y
 
 ![image](https://github.com/user-attachments/assets/e879983f-f8dc-4f44-9119-3234a27c1b80)
 
-
-A window may open presenting you with information about addressables. You can safely close this. To hide this for future packages, go to Edit > Preferences > Addressables and turn off `Open Addressables Report after build`. 
-
-![image](https://github.com/user-attachments/assets/2beddec5-7d5c-4c40-98f6-f955ee55a717)
-
-
 ## Uploading your mod
 After your mod has been packaged and given appropriate information, you can finally upload it to Mod.IO. To upload a mod, click the `Upload Mod` button. This will automatically zip-up and upload your mod. Once completed, a pop-up will notify you that your mod has been uploaded. You can check on your mod page by clicking the `Open Mod Page in Browser` option. For future updates of your mod, you will need to re-build and re-upload, but the data can stay the same. We recommend incrementing your mod version with each upload.
 

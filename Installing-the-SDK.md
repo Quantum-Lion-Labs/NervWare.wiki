@@ -38,31 +38,27 @@ https://github.com/Quantum-Lion-Labs/NervWare.git
 
 Click `Install`. The SDK will now install. This may take a moment. A `Project Settings` window may open. You can safely close this.
 
-## Project Validation
-The SDK needs to have some settings adjusted, luckily there is an automated solution for that. Click on the newly added `NervWare` menu option and choose `Welcome`.
-![image](https://github.com/user-attachments/assets/f3e2c530-f230-43ae-a71b-fa79a0f61916)
+## Logging in to Mod.IO
+After installing the SDK package, you now need to log-in. NervBox mods are hosted on Mod.IO. An account is required to do so. Luckily this is easy to do through the welcome panel.
 
-Click the `Validate` button next to `Validate Project` to validate the project settings. This may take a moment.
+To log in:
+
+From the welcome panel (if it is not visible go to the menu bar, choose NervWare > Welcome) enter the email that you wish to use for Mod.IO and click `Request Auth Code`. A code will be sent to your email, which you can then paste into the field to login. You will then be signed into the NervWare SDK.
+
+![image](https://github.com/user-attachments/assets/1ff60c10-c63c-4124-9356-39df0d9c37b3)
+
+## Project Settings Injection
+Following log-in, the SDK needs to have some settings adjusted to match NervBox's. Open up the welcome panel again. Then click the `Inject` button next to `Project Settings Not Injected` to validate the project settings. This may take a moment.
+
+![image](https://github.com/user-attachments/assets/9cce8ff3-adab-4ae0-bf6c-4b0decd77175)
 
 Upon completion you will see a pop-up letting you know it validated successfully!
 
 ![image](https://github.com/user-attachments/assets/768d0d49-5258-4afe-899d-0b099f5460d8)
 
-**You now need to restart your project to fully initialize the SDK.**
+**You now need to restart your project to fully initialize the SDK. A prompt will appear allowing you to automatically do so.**
 
-**TODO: auto restart editor/fix saints field not working until editor restart for some reason**
+If you ever change a setting, and your mods are no longer behaving how you expect them to, you can always re-inject the project settings using the same button.
 
-**TODO: LOG-IN Window Needs a Redraw after Validation**
-
-
-## Logging in to Mod.IO
-The last project settings step to do after installation is to log in to Mod.IO within the project. This can be done from the Welcome panel as well.
-
-To log in:
-
-Go to NervWare > Welcome.
-
-On the welcome screen, enter your email that you want to use for Mod.IO and click `Request Auth Code`. A code will be sent to your email, which you can then paste into the field to login. You will then be ready to make mods for NervBox!
-
-![image](https://github.com/user-attachments/assets/f5cf606f-2531-401b-989f-d74d99bf4af9)
-
+## What's Next
+Congrats! You have now installed the NervWare SDK. You can now begin [creating your first spawnable.](https://github.com/Quantum-Lion-Labs/NervWare/wiki/Creating-a-Simple-Spawnable)

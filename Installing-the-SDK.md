@@ -62,3 +62,14 @@ If you ever change a setting, and your mods are no longer behaving how you expec
 
 ## What's Next
 Congrats! You have now installed the NervWare SDK. You can now begin [creating your first spawnable.](https://github.com/Quantum-Lion-Labs/NervWare/wiki/Creating-a-Simple-Spawnable)
+
+## Updating the SDK
+If your SDK is out of date, you can update it through the Unity Package Manager.
+
+Go to Window > Package Manager. Select the `In Project Category`
+
+![image](https://github.com/user-attachments/assets/55f62a4f-07e5-4e3e-9f50-3acecd030b83)
+
+There will be a Quantum Lion Labs sub-category. Click the `Update` button to check for SDK updates and update your project.
+
+![image](https://github.com/user-attachments/assets/16ada3b4-4548-4858-8082-a3fc2e694c4c)

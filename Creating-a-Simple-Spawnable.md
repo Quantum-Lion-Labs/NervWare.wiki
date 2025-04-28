@@ -28,8 +28,8 @@ To use a Generic Grip, add the component to either your Spawnable Root or specif
 
 
 ## Other Components
-### MFImpact 
-[Recommended] For your object to have impact sounds, take bullet hits, and be able to be stabbed, it needs to be tagged with NervBox's material system. To do this, add a MF Impact component to your spawnable root. From there to use NervBox's materials, check the Override Surface Type toggle. From there, choose a Surface Type Override. Other properties on the component:
+### NBImpact 
+[Recommended] For your object to have impact sounds, take bullet hits, and be able to be stabbed, it needs to be tagged with NervBox's material system. To do this, add a NB Impact component to your spawnable root. From there to use NervBox's materials, check the Override Surface Type toggle. From there, choose a Surface Type Override. Other properties on the component:
 * Play Impact Sound - Disable this to prevent collision sounds on this object.
 * Stab Override - If enabled, the object will always be able to be stabbed, regardless of its material.
 * Override COM - Overrides the center of mass with a custom local value.
@@ -38,12 +38,12 @@ To use a Generic Grip, add the component to either your Spawnable Root or specif
 * Surface Hardness Override - The override surface hardness if desired.
 * Is Multi Material Object - Check this to be able to use multiple materials on one object. 
 
-![image](https://github.com/user-attachments/assets/a686cdf3-c422-48e0-a470-1f010dabc0b9)
+![image](https://github.com/user-attachments/assets/707c553a-0ed0-48db-9ad5-431d3d782b0e)
 
-### MF Collision Sender
-If you want you object to deal damage when hitting an enemy or player, add a MF Collision Sender component. Within the component set your hit impact multiplier to determine how strong your object is. Typically a value between 0.5 to 5 is good.
+### NB Collision Sender
+If you want you object to deal damage when hitting an enemy or player, add a NB Collision Sender component. Within the component set your hit impact multiplier to determine how strong your object is. Typically a value between 0.5 to 5 is good.
 
-![image](https://github.com/user-attachments/assets/6d400264-f927-4dfe-a269-f35194d02d24)
+![image](https://github.com/user-attachments/assets/f35429f7-2784-4f2e-91a0-723882f37df8)
 
 ### Holstering/Slottable Object
 If you want your object to be able to be holstered, add a Slottable Object component to the spawnable root. All references must be filled out: A primary grip must be assigned, this will be the grip that is required to be held before slotting. A start and end point must be defined as child objects of the slottable, in order to assist with positioning and rotating your object relative to the player's holster. You can click the `Add start and end points ` button to create them, but they must be positioned in the editor. The start and end points should line up with the long axis of your spawnable. For example, with a spear, you would put them on either end. The `Secondary Axis` field of the component should be perpendicular to your main axis. See the gizmos in the scene view to see how it aligns.

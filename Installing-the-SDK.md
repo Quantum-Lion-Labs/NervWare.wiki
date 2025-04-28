@@ -1,30 +1,34 @@
 ## Prerequisites
-You will need Git for the Unity package manager to function properly. You can get Git [here](https://git-scm.com/downloads/). Default installation settings are fine. Some systems may have this pre-installed. 
+You will need Git for the Unity package manager to function properly. You can download Git [here](https://git-scm.com/downloads/). Default installation settings are fine. Some systems may have this pre-installed. 
 
 ## Installing Unity
-You'll need Unity Hub and Unity version **6000.0.30f1**. 
 
-You can get Unity Hub [here](https://unity.com/download).
+### You will need Unity Hub and Unity version $${\color{red}6000.0.47f1}$$.
 
-Once Unity Hub is installed you can install the correct editor version by either visiting Unity's download archive or pasting this link into your browser's url: `unityhub://6000.0.30`. Once you see the `Install Unity 6` screen similar to below, follow the steps below.
+1. Install Unity Hub. You can download Unity Hub [here](https://unity.com/download).
 
-![image](https://github.com/user-attachments/assets/5b34f788-5bf0-4b09-a122-0c4d09403e10)
+2. Once Unity Hub is installed, open the installer for the correct editor version by pasting `unityhub://6000.0.47` into your browser, or by visiting Unity's [download archive](https://unity.com/releases/editor/archive).
+```
+unityhub://6000.0.47
+```
 
-## Required Modules
-NervWare SDK mods needs a few modules to work properly, so in the installer, choose `Android Build Support` and `Windows Build Support (IL2CPP)`
+3. **Make sure to include the required `Android Build Support` and `Windows Build Support (IL2CPP)` modules**. Everything else can be left unchecked.
 
-![image](https://github.com/user-attachments/assets/33912521-a5f9-4c2f-880f-3172a51650cd)
+![image](https://github.com/user-attachments/assets/802db1de-b487-418c-8b97-5c7aa609f187)
 
-![image](https://github.com/user-attachments/assets/14370a80-a507-42ff-b2ce-e22d7c1ec49e)
+![image](https://github.com/user-attachments/assets/03aaa654-b994-4454-a2c2-d234e709f95c)
 
-Everything else can be left unchecked. Press Continue to install Unity.
+4. Press Continue to install Unity with the required modules.
+
+![image](https://github.com/user-attachments/assets/56901fd3-ea36-487f-bd82-3d215dd05f27)
+
 
 ## Making the SDK Unity Project
 Once Unity has finished installing, you can make your SDK project. In the `Projects` section of the Unity Hub, choose `New Project`
 
 You can name the project whatever you'd like. You can also store the project wherever you like. The only requirements here are that you choose `Universal 3D Core` as your template project, and that the `Editor Version` is `6000.0.30f1`. This will ensure the render pipeline is setup correctly. Press `Create project` to continue.
 
-![image](https://github.com/user-attachments/assets/5d691fa0-ecbe-48d7-a26f-a3725f7dd1ce)
+![image](https://github.com/user-attachments/assets/f6c297bc-8dfe-46d8-87a6-971abda42203)
 
 After a small wait you should be presented with the Unity Editor. Now it is time to install the SDK.
 

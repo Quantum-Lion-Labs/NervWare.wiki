@@ -10,20 +10,77 @@ Shown below is the generic grip component.
 
 ![image](https://github.com/user-attachments/assets/71e5e8cf-223b-4f40-9fc8-08e659a15afa)
 
+**Generally a grip will need a collider or trigger in order to be detected. The collider should be on the same object as the grip component!**
+
 If there are any additional grip types that you feel would be beneficial to NervBox, please contact the team!
 
 ## Properties of all Grips
 
-All grips share several fields. The first major settings group is the interaction settings:
+All grips share several fields.
+
+### Interaction Settings
+
+![image](https://github.com/user-attachments/assets/d3f90cb5-f027-4554-a2b1-f3a7e7ebe1d9)
+
+These settings are used for determining when the object should be grabbed, whether it can be forced grab, and how collision will work.
+
+- `Can Be Force grabbed` Whether the grip will be able to be force grabbed. 
+- `Show Indicator` If enabled, the grip indicator will be visible on the object.
+- `Hold Type` Specifies how a grip can be grabbed. The options are:
+    - `Multiple Hands` Multiple hands can grab this grip simultaneously.
+    - `Only one Hand` Only one hand can grab this grip at a time.
+    - `Left Only` Only left hands can grab this grip.
+    - `Right Only` Only right hands can grab this grip.
+    - `Swap Grip` If the grip is currently held by another hand, then that other hand will release that grip.
+- `Require Additional Wrist Motion` If enabled, the constraints applied to the player wrists will be loosened. This is typically enabled for props like firearms.
+
+### Hand Joint Settings
+
+![image](https://github.com/user-attachments/assets/74e0bc0f-1382-4fdd-83dc-4dcea43eebfd)
+
+All grabbed objects are connected via joints. Currently we expose two properties of those joints:
+- `Grab Rotation Limits` When grabbed, how much rotational freedom is available in each axis. Set this to zero to lock any rotational movement.
+- `Joint Break Force` How much force (in newtons) it takes to break the joint. When the joint breaks you will drop the object. Increase this if you find your object is releasing too often.
+
+### Positioning Settings
+
+![image](https://github.com/user-attachments/assets/5a8ec472-e8e6-46aa-81d4-bba2c5d528a1)
+
+This is where the different grip types will tend to diverge. Generally they all have 3 fields:
+- `Flip Horizontal` When checked, the grip will mirror over the x (red) axis per hand instead of not mirroring. 
+- `Target Transform` When not assigned, the grip will reference the transform of the grip itself for grips that have specific positioning. This can be useful for grips with big trigger ranges.
+- `Radius` This will offset the palm from the grip. This is also used in calculations for cylinder and sphere grips.
+
+### Using Handposes
+
 
 
 ## Generic Grip
 
+There are no specific fields to this grip. This grip just requires that there are colliders either attached to this component or as a child of this component. ALL child colliders (except triggers) will be considered when evaluating this grip.
+
 ## Point Grip
+
+Point grips require some sort of trigger or collider to define their grab range. In NervBox we typically use a sphere trigger on the same game object as the point grip, as shown below:
+
+![image](https://github.com/user-attachments/assets/93ccff1e-4443-435f-bc0a-cc0050a2ed40)
+
+Point grips should be center aligned with their objects in order to ensure that they're symmetrical when grabbed. If you assign a target transform you can have your grip be offset from grip's transform and trigger. You'll also want to set a grip radius for thicker objects. **TODO CENTERING TOOL, create target transform button**
+
+Point grips have a few additional fields:
+- `Allow Flipping Up Axis` If enabled, the grip can be grabbed upside down on the up/y (green) axis.
+- `Allow Flipping Forward Axis` If enabled, the grip can be grabbed upside down on the z/forward (blue) axis.
+
+![image](https://github.com/user-attachments/assets/f172b27b-0d44-4900-87d4-a050ba67639e)
 
 ## Cylinder Grip
 
+Cylinder grips require a collider or trigger to represent their grab range. In NervBox we typically use either the actual collision geometry of the object itself, or a capsule trigger. 
+
+![image](https://github.com/user-attachments/assets/59ae46a5-3bdc-4a4f-ad03-4ba449afb95c)
+
+
 ## Sphere Grip
 
-## Using Handposes
+
 

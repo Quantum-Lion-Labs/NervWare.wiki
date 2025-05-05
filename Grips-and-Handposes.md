@@ -1,7 +1,8 @@
-# Grips Introduction
+## Overview
+
 Grips in NervBox are very useful for creating detailed interactable props. Given their detail, they are a bit complicated, and may change in the future. As such, be prepared to have to re-upload your mods with grips, given there are breaking changes.
 
-Currently in NervBox, we offer 4 grip types:
+Currently we offer 4 grip types:
 - Point Grip: A grip that is set at a fixed position and rotation. For example, the trigger grip of a pistol. These grips can be flipped along different axis's if necessary. It is recommended to use a handpose with these.
 - Generic Grip: A grip that can be grabbed from anywhere, with procedural posing. Generic grips can be on individual colliders or on the root of objects, allowing the objects to be grabbed from any position or rotation. When the player hand searches for grips, these grips are scored lower than all of the other grips. For example, if a point grip was in the same place as a generic grip, the point grip would be prioritized.
 - Cylinder Grip: A grip that can be grabbed anywhere along a line. The rotation of the hand is constrained to be parallel with the line. An example usage of this grip would be the handle of a sword.
@@ -53,7 +54,11 @@ This is where the different grip types will tend to diverge. Generally they all 
 
 ### Using Handposes
 
+![image](https://github.com/user-attachments/assets/38d8e308-fb24-4225-8838-fbebdc1af10c)
 
+Grips have a several handpose settings available. To use a handpose, check the `Use Hand Pose` field on the grip. Then on the `Pose` dropdown, pick a handpose from the list of existing handposes. A pair of preview hands will spawn, which you can toggle on/off with the `Show Left/Right Preview` checkboxes. If you don't wish to use a handpose and instead wish to use the procedural handposing, ensure `Use Procedural Posing Fallback` is checked. If unchecked no pose will be applied and your hands will animate like before.
+
+![image](https://github.com/user-attachments/assets/eaa3eaa5-8dc5-4805-b1f6-3052162724f8)
 
 ## Generic Grip
 
@@ -79,8 +84,15 @@ Cylinder grips require a collider or trigger to represent their grab range. In N
 
 ![image](https://github.com/user-attachments/assets/59ae46a5-3bdc-4a4f-ad03-4ba449afb95c)
 
+For cylinder grips, you'll want to ensure you have a non-zero `Radius` and `height` set. The height determines the length of your cylinder grip. Use the Gizmo in the scene view to preview your grip.
+
+![image](https://github.com/user-attachments/assets/d070ed89-db8a-4bc5-8534-c2136a8c6967)
+
+![image](https://github.com/user-attachments/assets/2ede961f-bb8a-4021-82ae-e9749a05f01d)
 
 ## Sphere Grip
 
+A sphere grip also requires a trigger or collider, but behaves a little bit differently. If there is a sphere collider on/as a child of the object, the grip will use that sphere to base the grip on instead. Otherwise use the grip `Radius` field to set the sphere's radius.
 
+![image](https://github.com/user-attachments/assets/0a3e26eb-1e58-4e26-bc6f-62b96742257a)
 

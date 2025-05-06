@@ -56,7 +56,7 @@ This is where the different grip types will tend to diverge. Generally they all 
 
 ![image](https://github.com/user-attachments/assets/38d8e308-fb24-4225-8838-fbebdc1af10c)
 
-Grips have a several handpose settings available. To use a handpose, check the `Use Hand Pose` field on the grip. Then on the `Pose` dropdown, pick a handpose from the list of existing handposes. A pair of preview hands will spawn, which you can toggle on/off with the `Show Left/Right Preview` checkboxes. If you don't wish to use a handpose and instead wish to use the procedural handposing, ensure `Use Procedural Posing Fallback` is checked. If unchecked no pose will be applied and your hands will animate like before.
+Grips have a several handpose settings available. To use a handpose, click the `Choose Pose` button and pick a handpose from the window that appears. A pair of preview hands will spawn, which you can toggle on/off with the `Show Left/Right Preview` checkboxes. If you don't wish to use a handpose and instead wish to use the procedural handposing, ensure `Use Procedural Posing Fallback` is checked as well as that there is no handpose assigned. If unchecked no pose will be applied and your hands will animate like before.
 
 ![image](https://github.com/user-attachments/assets/eaa3eaa5-8dc5-4805-b1f6-3052162724f8)
 

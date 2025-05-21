@@ -9,7 +9,7 @@ Currently we offer 4 grip types:
 - Sphere Grip: A grip that represents a sphere. The hand is rotated and positioned relative to the center of the sphere. An example usage of this grip would be a basketball.
 Shown below is the generic grip component.
 
-![image](https://github.com/user-attachments/assets/71e5e8cf-223b-4f40-9fc8-08e659a15afa)
+![image](https://github.com/user-attachments/assets/f6c48222-e86c-4f67-b0cc-8618b516634b)
 
 **Generally a grip will need a collider or trigger in order to be detected. The collider should be on the same object as the grip component!**
 
@@ -17,7 +17,7 @@ If there are any additional grip types that you feel would be beneficial to Nerv
 
 ## Properties of all Grips
 
-All grips share several fields.
+All grips share several fields. Some of these may be under the `Advanced Settings` foldout. 
 
 ### Interaction Settings
 

@@ -40,7 +40,7 @@ https://github.com/Quantum-Lion-Labs/NervWare.git
 ```
 ![image](https://github.com/user-attachments/assets/524ae4ec-b7d4-4439-8f64-af554d059848)
 
-Click `Install`. The SDK will now install. This may take a moment. A `Project Settings` window may open. You can safely close this.
+Click `Install`. The SDK will now install. This may take a moment. A `Project Settings` window may open. You can safely close this. You will now have the **latest** version of the NervWare SDK.
 
 ## Logging in to Mod.IO
 After installing the SDK package, you now need to log-in. NervBox mods are hosted on Mod.IO. An account is required to do so. Luckily this is easy to do through the welcome panel.

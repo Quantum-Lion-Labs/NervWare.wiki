@@ -67,7 +67,7 @@ If you ever change a setting, and your mods are no longer behaving how you expec
 ## What's Next
 Congrats! You have now installed the NervWare SDK. You can now begin [creating your first spawnable.](https://github.com/Quantum-Lion-Labs/NervWare/wiki/Creating-a-Simple-Spawnable)
 
-## Updating the SDK
+## FOR FUTURE SDK UPDATES - Updating the SDK
 If your SDK is out of date, you can update it through the Unity Package Manager.
 
 Go to Window > Package Manager. Select the `In Project Category`

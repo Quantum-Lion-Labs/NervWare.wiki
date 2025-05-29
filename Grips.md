@@ -19,30 +19,6 @@ If there are any additional grip types that you feel would be beneficial to Nerv
 
 All grips share several fields. Some of these may be under the `Advanced Settings` foldout. 
 
-### Interaction Settings
-
-![image](https://github.com/user-attachments/assets/d3f90cb5-f027-4554-a2b1-f3a7e7ebe1d9)
-
-These settings are used for determining when the object should be grabbed, whether it can be forced grab, and how collision will work.
-
-- `Can Be Force grabbed` Whether the grip will be able to be force grabbed. 
-- `Show Indicator` If enabled, the grip indicator will be visible on the object.
-- `Hold Type` Specifies how a grip can be grabbed. The options are:
-    - `Multiple Hands` Multiple hands can grab this grip simultaneously.
-    - `Only one Hand` Only one hand can grab this grip at a time.
-    - `Left Only` Only left hands can grab this grip.
-    - `Right Only` Only right hands can grab this grip.
-    - `Swap Grip` If the grip is currently held by another hand, then that other hand will release that grip.
-- `Require Additional Wrist Motion` If enabled, the constraints applied to the player wrists will be loosened. This is typically enabled for props like firearms.
-
-### Hand Joint Settings
-
-![image](https://github.com/user-attachments/assets/74e0bc0f-1382-4fdd-83dc-4dcea43eebfd)
-
-All grabbed objects are connected via joints. Currently we expose two properties of those joints:
-- `Grab Rotation Limits` When grabbed, how much rotational freedom is available in each axis. Set this to zero to lock any rotational movement.
-- `Joint Break Force` How much force (in newtons) it takes to break the joint. When the joint breaks you will drop the object. Increase this if you find your object is releasing too often.
-
 ### Positioning Settings
 
 ![image](https://github.com/user-attachments/assets/5a8ec472-e8e6-46aa-81d4-bba2c5d528a1)
@@ -52,11 +28,37 @@ This is where the different grip types will tend to diverge. Generally they all 
 - `Target Transform` When not assigned, the grip will reference the transform of the grip itself for grips that have specific positioning. This can be useful for grips with big trigger ranges.
 - `Radius` This will offset the palm from the grip. This is also used in calculations for cylinder and sphere grips.
 
-### Using Handposes
+### Interaction Settings
 
-![image](https://github.com/user-attachments/assets/38d8e308-fb24-4225-8838-fbebdc1af10c)
+![image](https://github.com/user-attachments/assets/d3f90cb5-f027-4554-a2b1-f3a7e7ebe1d9)
 
-Grips have a several handpose settings available. To use a handpose, click the `Choose Pose` button and pick a handpose from the window that appears. A pair of preview hands will spawn, which you can toggle on/off with the `Show Left/Right Preview` checkboxes. If you don't wish to use a handpose and instead wish to use the procedural handposing, ensure `Use Procedural Posing Fallback` is checked as well as that there is no handpose assigned. If unchecked no pose will be applied and your hands will animate like before.
+These settings are used for determining when the object should be grabbed, whether it can be forced grab, and how collision will work.
+
+- `Can Be Force grabbed` Whether the grip will be able to be force grabbed. 
+- `Show Indicator` If enabled, the grip indicator will be visible on the object.
+- `Advanced - Hold Type` Specifies how a grip can be grabbed. The options are:
+    - `Multiple Hands` Multiple hands can grab this grip simultaneously.
+    - `Only one Hand` Only one hand can grab this grip at a time.
+    - `Left Only` Only left hands can grab this grip.
+    - `Right Only` Only right hands can grab this grip.
+    - `Swap Grip` If the grip is currently held by another hand, then that other hand will release that grip.
+- `Advanced - Require Additional Wrist Motion` If enabled, the constraints applied to the player wrists will be loosened. This is typically enabled for props like firearms.
+
+### Advanced - Hand Joint Settings
+
+![image](https://github.com/user-attachments/assets/74e0bc0f-1382-4fdd-83dc-4dcea43eebfd)
+
+All grabbed objects are connected via joints. Currently we expose two properties of those joints:
+- `Grab Rotation Limits` When grabbed, how much rotational freedom is available in each axis. Set this to zero to lock any rotational movement.
+- `Joint Break Force` How much force (in newtons) it takes to break the joint. When the joint breaks you will drop the object. Increase this if you find your object is releasing too often.
+
+
+
+### Advanced - Using Handposes
+
+![image](https://github.com/user-attachments/assets/c132f9ad-30c6-41f2-a602-a738240d98f2)
+
+Grips have several handpose settings available. To use a handpose, click the `Choose Pose` button and pick a handpose from the window that appears. A pair of preview hands will spawn, which you can toggle on/off with the `Show Left/Right Preview` checkboxes. If you don't wish to use a handpose and instead wish to use the procedural handposing, ensure `Use Procedural Posing Fallback` is checked as well as that there is no handpose assigned. If unchecked no pose will be applied and your hands will animate as if you had an empty hand.
 
 ![image](https://github.com/user-attachments/assets/eaa3eaa5-8dc5-4805-b1f6-3052162724f8)
 

@@ -50,7 +50,7 @@ For each static object with collision in your scene:
 - Assign an Acoustic Material Properties scriptable object (provided in the SDK).
 - Add a Meta XR Acoustic Geometry component to the game object.
 
-Once your scene geometry has been appropriately tagged, create a GameObject, name it whatever you'd like, then add a `Meta XR Acoustic Map` component to it. Click `Bake Acoustics` to build the acoustic geometry map. This may take a few minutes. Your scene will now be baked for audio! This will create several files in your scene's folder, do not move or change them, or you may encounter errors or unexpected behavior.
+Once your scene geometry has been appropriately tagged, create a GameObject, name it `Acoustic Map` or whatever you'd like, then add a `Meta XR Acoustic Map` component to it. Open up `Mapping Configuration`, then click `Map Scene` to automatically place audio probes. It is recommended to click `Prune Scene` after to clean up any probes that are out of bounds. Finally, click `Bake Acoustics` to build the acoustic geometry, and acoustic map. This may take a few minutes. Your scene will now be baked for audio! This will create several files in your scene's folder, do not move or change them, or you may encounter errors or unexpected behavior.
 
 ![image](https://github.com/user-attachments/assets/21b22601-692e-4c83-887b-7e13bf3e6d42)
 
@@ -70,8 +70,17 @@ For NPCs to be able to navigate within the scene, each level needs to have navig
 ## Lighting
 NervBox uses baked lighting in order to achieve high fidelity visuals and good performance. Baked lighting is tricky, so have some patience! 
 
-### Lightmaps
+### Adaptive Probe Volume (APV) Setup
+For dynamic objects to be lit properly, you will need light probes. NervBox uses Unity 6's new Adaptive Probe Volumes as they are simple to use and performant.
 
-### APVs
+The easiest setup for APVs is to add the component to a gameobject, and to set their mode to "Scene".
+They will be baked along with lightmaps and reflection probes when baking the scene.
+![image](https://github.com/user-attachments/assets/2f03c5d6-6acf-4f1b-967b-f0cb14735ed4)
 
 ### Reflection Probes
+Reflection Probes are vital in Unity for creating realistic reflections, capturing a spherical view of their surroundings and storing it as a Cubemap. To place one, navigate to the Unity editor menu and select GameObject > Light > Reflection Probe.
+
+Once placed, adjust the probe's position and its "Size" property to define the influence volume where its reflections will be applied. You can refine this bounding box using the Inspector. For optimal results, position probes in areas where reflections would noticeably change, such as room centers or near large reflective objects. Remember to "Bake" the probe for static reflections; for dynamic objects, set the "Type" to "Realtime," keeping performance in mind.
+
+### Lightmaps
+Once you've set up your Light and Reflection Probes, it's time to bake them, and your lightmaps. Default settings should be fine, just make sure to keep the lightmap resolution at a level that allows for baking down to 1 4k texture.

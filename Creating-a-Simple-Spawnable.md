@@ -30,16 +30,9 @@ To use a `Generic Grip`, add the component to either your Spawnable Root or spec
 
 ## Other Components
 ### NBImpact 
-[Recommended] For your object to have impact sounds, take bullet hits, and be able to be stabbed, it needs to be tagged with NervBox's material system. To do this, add a NB Impact component to your spawnable root. From there to use NervBox's materials, check the Override Surface Type toggle. From there, choose a Surface Type Override. Other properties on the component:
-* Play Impact Sound - Disable this to prevent collision sounds on this object.
-* Stab Override - If enabled, the object will always be able to be stabbed, regardless of its material.
-* Override COM - Overrides the center of mass with a custom local value.
-* Override Inertia Tensor - Overrides the inertia tensor with a custom local value.
-* Override Surface Hardness - Whether to override the surface hardness from the assigned material. 
-* Surface Hardness Override - The override surface hardness if desired.
-* Is Multi Material Object - Check this to be able to use multiple materials on one object. 
+[Recommended] For your object to have impact sounds, take bullet hits, and be able to be stabbed, it needs to be tagged with NervBox's material system. To do this, add a NB Impact component to your spawnable root. From there to use NervBox's materials, simply choose a material type. If you'd like to make your own material, check the `Use Custom Material` property. You'll also need to provide collision sounds in the `Impact Clips` array.
 
-![image](https://github.com/user-attachments/assets/707c553a-0ed0-48db-9ad5-431d3d782b0e)
+![image](https://github.com/user-attachments/assets/903416d4-44c7-490a-8d52-b9af3efd6463)
 
 ### NB Collision Sender
 If you want you object to deal damage when hitting an enemy or player, add a NB Collision Sender component. Within the component set your hit impact multiplier to determine how strong your object is. Typically a value between 0.5 to 5 is good.

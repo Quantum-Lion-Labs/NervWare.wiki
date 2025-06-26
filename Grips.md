@@ -9,7 +9,7 @@ Currently we offer 4 grip types:
 - Sphere Grip: A grip that represents a sphere. The hand is rotated and positioned relative to the center of the sphere. An example usage of this grip would be a basketball.
 Shown below is the generic grip component.
 
-![image](https://github.com/user-attachments/assets/f6c48222-e86c-4f67-b0cc-8618b516634b)
+![image](https://github.com/user-attachments/assets/aa1647f9-d78b-4697-a12c-a89d254fe670)
 
 **Generally a grip will need a collider or trigger in order to be detected. The collider should be on the same object as the grip component!**
 
@@ -19,9 +19,9 @@ If there are any additional grip types that you feel would be beneficial to Nerv
 
 All grips share several fields. Some of these may be under the `Advanced Settings` foldout. 
 
-### Positioning Settings
+### Positioning Settings - Point, Sphere & Cylinder Grips
 
-![image](https://github.com/user-attachments/assets/5a8ec472-e8e6-46aa-81d4-bba2c5d528a1)
+![image](https://github.com/user-attachments/assets/d2644d0c-7178-4b0a-b98d-4e20aa23b736)
 
 This is where the different grip types will tend to diverge. Generally they all have 3 fields:
 - `Flip Horizontal` When checked, the grip will mirror over the x (red) axis per hand instead of not mirroring. 
@@ -30,7 +30,9 @@ This is where the different grip types will tend to diverge. Generally they all 
 
 ### Interaction Settings
 
-![image](https://github.com/user-attachments/assets/d3f90cb5-f027-4554-a2b1-f3a7e7ebe1d9)
+![image](https://github.com/user-attachments/assets/56387823-41d0-4cca-b94f-d94d1e28b227)
+
+![image](https://github.com/user-attachments/assets/f6c4f638-6b2e-4eb7-b0d0-0a2c09a706f2)
 
 These settings are used for determining when the object should be grabbed, whether it can be forced grab, and how collision will work.
 
@@ -72,13 +74,13 @@ Point grips require some sort of trigger or collider to define their grab range.
 
 ![image](https://github.com/user-attachments/assets/93ccff1e-4443-435f-bc0a-cc0050a2ed40)
 
-Point grips should be center aligned with their objects in order to ensure that they're symmetrical when grabbed. If you assign a target transform you can have your grip be offset from grip's transform and trigger. You'll also want to set a grip radius for thicker objects. **TODO CENTERING TOOL, create target transform button**
+Point grips should be center aligned with their objects in order to ensure that they're symmetrical when grabbed. If you assign a target transform you can have your grip be offset from grip's transform and trigger. You'll also want to set a grip radius for thicker objects.
 
 Point grips have a few additional fields:
 - `Allow Flipping Up Axis` If enabled, the grip can be grabbed upside down on the up/y (green) axis.
 - `Allow Flipping Forward Axis` If enabled, the grip can be grabbed upside down on the z/forward (blue) axis.
 
-![image](https://github.com/user-attachments/assets/f172b27b-0d44-4900-87d4-a050ba67639e)
+![image](https://github.com/user-attachments/assets/33319af0-27de-4f04-8b91-e34577c5d9d6)
 
 ## Cylinder Grip
 

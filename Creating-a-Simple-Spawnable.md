@@ -37,7 +37,7 @@ To use a `Generic Grip`, add the component to either your Spawnable Root or spec
 ### NB Collision Sender
 If you want you object to deal damage when hitting an enemy or player, add a NB Collision Sender component. Within the component set your hit impact multiplier to determine how strong your object is. Typically a value between 0.5 to 5 is good.
 
-![image](https://github.com/user-attachments/assets/f35429f7-2784-4f2e-91a0-723882f37df8)
+<img width="709" height="187" alt="image" src="https://github.com/user-attachments/assets/5a5de805-2236-4a1e-9eea-915f2ba3f263" />
 
 ### Holstering/Slottable Object
 If you want your object to be able to be holstered, add a Slottable Object component to the spawnable root. All references must be filled out: A primary grip must be assigned, this will be the grip that is required to be held before slotting. A start and end point must be defined as child objects of the slottable, in order to assist with positioning and rotating your object relative to the player's holster. You can click the `Add start and end points ` button to create them, but they must be positioned in the editor. The start and end points should line up with the long axis of your spawnable. For example, with a spear, you would put them on either end. The `Secondary Axis` field of the component should be perpendicular to your main axis. See the gizmos in the scene view to see how it aligns.
